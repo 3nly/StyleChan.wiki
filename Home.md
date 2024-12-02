@@ -6,7 +6,7 @@ StyleChan's options menu can be opened at any time with <kbd>CTRL</kbd>  + <kbd>
 
 ### Features:
 
-- [[Editing StyleChan|Editing-StyleChan]]: See how you can customize OneeChan code.
+- [[Editing StyleChan|Editing-StyleChan]]: See how you can customize StyleChan code.
 - [[Custom Themes|Custom-Themes]]: See how Custom Themes work and download additional custom themes.
 
 ### Troubleshooting:
