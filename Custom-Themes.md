@@ -34,32 +34,15 @@ It is possible to import 4chanSS and Appchan X styles as well. StyleChan will on
 
 ### Custom Themes:
 
-~~Right-click the image and save as... to download~~. Note: if you want your custom theme here just open a new issue with your theme, I'll add it here np.
+Right-click the image and save as... to download. Note: if you want your custom theme here just open a new issue with your theme, I'll add it here np.
 
-Musume
+[![Penumbra](https://github.com/user-attachments/assets/3aa238ec-079c-4c3f-9a7e-85fcfe094866)](https://github.com/user-attachments/files/18273403/Penumbra.json)
 
-![687474703a2f2f692e696d6775722e636f6d2f654e7354644f392e6a7067](https://github.com/user-attachments/assets/ffbd540b-a530-47ff-a7a8-9b8539862167)
+[![BakaBT](https://github.com/user-attachments/assets/38619879-081d-4622-9e7f-b0c731e3e1cd)](https://github.com/user-attachments/files/18273524/BakaBT-1732742354066.json)
 
-Langley
+[![RedUX](https://github.com/user-attachments/assets/5ac46d8a-4d83-42d8-b49d-bf26ea73518c)](https://github.com/user-attachments/files/18273536/RedUX-1732742425709.json)
 
-![687474703a2f2f692e696d6775722e636f6d2f4c6c5053524c662e6a7067](https://github.com/user-attachments/assets/2ca8cd3c-1eff-4cf7-b929-3e4b44968352)
+[![Solarized Light](https://github.com/user-attachments/assets/d0e6b66c-b1dd-4c48-bfd8-f6736f2eac2d)](https://github.com/user-attachments/files/18273547/Solarized.Light-1732742433393.json)
 
-モノクロ
+[![ピンク](https://github.com/user-attachments/assets/cc89220b-d010-4dd5-8979-51b1fd8c336a)](https://github.com/user-attachments/files/18273558/default.json)
 
-![687474703a2f2f692e696d6775722e636f6d2f79593957347a432e6a7067](https://github.com/user-attachments/assets/407324fa-0704-43f9-a44a-5bfc43473172)
-
-Penumbra
-
-![687474703a2f2f692e696d6775722e636f6d2f6f3377635461722e6a7067](https://github.com/user-attachments/assets/4c4236f3-05ee-4dc2-b8c6-ec44c0dafeea)
-
-Blue Phallus
-
-![687474703a2f2f692e696d6775722e636f6d2f49516c6942616b2e6a7067](https://github.com/user-attachments/assets/20f71f2f-0328-48fc-b379-b8e8a3806b63)
-
-Yotsuba B Rewired
-
-![687474703a2f2f692e696d6775722e636f6d2f47414e6b6766332e706e67](https://github.com/user-attachments/assets/ff91b38b-748a-411f-bfd6-dc826a009c10)
-
-Snowy
-
-![68747470733a2f2f692e696d6775722e636f6d2f7872724f736c6f2e706e67](https://github.com/user-attachments/assets/ec73ead8-19e7-452c-96c9-03c7a7d8741b)
