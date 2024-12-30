@@ -1,4 +1,4 @@
-Newer versions of Firefox and Chrome now allow you to browse the local storage and delete values.
+Newer versions of Firefox and Chrome now allow you to browse the local storage and delete saved keys.
 
 While browsing 4chan press F12 to open the developer tools, then filter for StyleChan.
 Right-click to delete a key.
