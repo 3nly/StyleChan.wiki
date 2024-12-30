@@ -48,3 +48,4 @@ Note: if you want your custom theme here just [make a post here](https://github.
 
 [![ピンク](https://github.com/user-attachments/assets/cc89220b-d010-4dd5-8979-51b1fd8c336a)](https://github.com/user-attachments/files/18273558/default.json)
 
+[![Genergray](https://github.com/user-attachments/assets/19367389-d8e6-4f37-997f-0b8877e2c54e)](https://github.com/user-attachments/files/18274510/Genergray.json)
