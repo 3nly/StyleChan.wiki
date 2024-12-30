@@ -34,7 +34,9 @@ It is possible to import 4chanSS and Appchan X styles as well. StyleChan will on
 
 ### Custom Themes:
 
-Right-click the image and Save Link As... to download. Note: if you want your custom theme here just open a new issue with your theme, I'll add it here np.
+Right-click the image and Save Link As... to download. 
+
+Note: if you want your custom theme here just [make a post here](https://github.com/3nly/StyleChan/discussions/9) with your theme, I'll add it np.
 
 [![Penumbra](https://github.com/user-attachments/assets/3aa238ec-079c-4c3f-9a7e-85fcfe094866)](https://github.com/user-attachments/files/18273403/Penumbra.json)
 
