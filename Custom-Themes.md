@@ -50,7 +50,7 @@ Note: if you want your custom theme here just [make a post here](https://github.
 
 [![Genergray](https://github.com/user-attachments/assets/19367389-d8e6-4f37-997f-0b8877e2c54e)](https://github.com/user-attachments/files/18274510/Genergray.json)
 
-[![Yotsuba B Rewired](https://github.com/user-attachments/assets/eaa93d37-f22b-4405-a918-a4c603057cb9)](https://github.com/user-attachments/files/18274726/Yotsuba.B.Rewired.json)
+[![Yotsuba B Rewired](https://github.com/user-attachments/assets/c686f6e4-942f-4ecf-b2c2-0653b95f6a3f)](https://github.com/user-attachments/files/18274726/Yotsuba.B.Rewired.json)
 
 [![Langley](https://github.com/user-attachments/assets/d89057a1-dce1-48ce-9799-d2a92d4d3c12)](https://github.com/user-attachments/files/18274730/Langley.json)
 
