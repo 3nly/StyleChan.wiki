@@ -54,3 +54,5 @@ Note: if you want your custom theme here just [make a post here](https://github.
 
 [![Langley](https://github.com/user-attachments/assets/d89057a1-dce1-48ce-9799-d2a92d4d3c12)](https://github.com/user-attachments/files/18274730/Langley.json)
 
+[![gruvsofthard](https://github.com/user-attachments/assets/2c7ad7c1-2ddb-43d3-a7b9-e773e3153545)](https://github.com/user-attachments/files/26882242/gruvsofthard.json)
+
