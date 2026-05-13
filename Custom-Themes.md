@@ -56,3 +56,8 @@ Note: if you want your custom theme here just [make a post here](https://github.
 
 [![gruvsofthard](https://github.com/user-attachments/assets/2c7ad7c1-2ddb-43d3-a7b9-e773e3153545)](https://github.com/user-attachments/files/26882242/gruvsofthard.json)
 
+[![Catppuccin Late](ttps://github.com/user-attachments/assets/c9b4fdc3-0efb-4e3b-840e-b23a26bbceef)](https://github.com/user-attachments/files/27684449/Catppuccin.Late.json)
+
+[![Catppuccin Mocha](https://github.com/user-attachments/assets/b2f09146-3f80-459b-8280-9b2c507e2ed7)](https://github.com/user-attachments/files/27684450/Catppuccin.Mocha.json)
+
+[![W10](https://github.com/user-attachments/assets/9c7eb178-8a33-4a14-b6a9-fc96b298e03d)](https://github.com/user-attachments/files/27684446/W10.json)
