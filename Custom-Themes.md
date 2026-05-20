@@ -38,26 +38,26 @@ Right-click the image and Save Link As... to download.
 
 Note: if you want your custom theme here just [make a post here](https://github.com/3nly/StyleChan/discussions/9) with your theme, I'll add it np.
 
-[![Penumbra](https://github.com/user-attachments/assets/3aa238ec-079c-4c3f-9a7e-85fcfe094866)](https://github.com/user-attachments/files/18273403/Penumbra.json)
+[![Penumbra](https://github.com/user-attachments/assets/3aa238ec-079c-4c3f-9a7e-85fcfe094866)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Penumbra.json)
 
-[![BakaBT](https://github.com/user-attachments/assets/38619879-081d-4622-9e7f-b0c731e3e1cd)](https://github.com/user-attachments/files/18273524/BakaBT-1732742354066.json)
+[![BakaBT](https://github.com/user-attachments/assets/38619879-081d-4622-9e7f-b0c731e3e1cd)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/BakaBT.json)
 
-[![RedUX](https://github.com/user-attachments/assets/5ac46d8a-4d83-42d8-b49d-bf26ea73518c)](https://github.com/user-attachments/files/18273536/RedUX-1732742425709.json)
+[![RedUX](https://github.com/user-attachments/assets/5ac46d8a-4d83-42d8-b49d-bf26ea73518c)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/RedUX.json)
 
-[![Solarized Light](https://github.com/user-attachments/assets/d0e6b66c-b1dd-4c48-bfd8-f6736f2eac2d)](https://github.com/user-attachments/files/18273547/Solarized.Light-1732742433393.json)
+[![Solarized Light](https://github.com/user-attachments/assets/d0e6b66c-b1dd-4c48-bfd8-f6736f2eac2d)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Solarized.Light.json)
 
-[![ピンク](https://github.com/user-attachments/assets/cc89220b-d010-4dd5-8979-51b1fd8c336a)](https://github.com/user-attachments/files/18273558/default.json)
+[![ピンク](https://github.com/user-attachments/assets/cc89220b-d010-4dd5-8979-51b1fd8c336a)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/%E3%83%94%E3%83%B3%E3%82%AF.json)
 
-[![Genergray](https://github.com/user-attachments/assets/19367389-d8e6-4f37-997f-0b8877e2c54e)](https://github.com/user-attachments/files/18274510/Genergray.json)
+[![Genergray](https://github.com/user-attachments/assets/19367389-d8e6-4f37-997f-0b8877e2c54e)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Genergray.json)
 
-[![Yotsuba B Rewired](https://github.com/user-attachments/assets/c686f6e4-942f-4ecf-b2c2-0653b95f6a3f)](https://github.com/user-attachments/files/18274726/Yotsuba.B.Rewired.json)
+[![Yotsuba B Rewired](https://github.com/user-attachments/assets/c686f6e4-942f-4ecf-b2c2-0653b95f6a3f)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Yotsuba.B.Rewired.json)
 
-[![Langley](https://github.com/user-attachments/assets/d89057a1-dce1-48ce-9799-d2a92d4d3c12)](https://github.com/user-attachments/files/18274730/Langley.json)
+[![Langley](https://github.com/user-attachments/assets/d89057a1-dce1-48ce-9799-d2a92d4d3c12)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Langley.json)
 
-[![gruvsofthard](https://github.com/user-attachments/assets/2c7ad7c1-2ddb-43d3-a7b9-e773e3153545)](https://github.com/user-attachments/files/26882242/gruvsofthard.json)
+[![gruvsofthard](https://github.com/user-attachments/assets/2c7ad7c1-2ddb-43d3-a7b9-e773e3153545)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/gruvsofthard.json)
 
-[![Catppuccin Late](https://github.com/user-attachments/assets/c9b4fdc3-0efb-4e3b-840e-b23a26bbceef)](https://github.com/user-attachments/files/27684449/Catppuccin.Late.json)
+[![Catppuccin Late](https://github.com/user-attachments/assets/c9b4fdc3-0efb-4e3b-840e-b23a26bbceef)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Catppuccin.Late.json)
 
-[![Catppuccin Mocha](https://github.com/user-attachments/assets/b2f09146-3f80-459b-8280-9b2c507e2ed7)](https://github.com/user-attachments/files/27684450/Catppuccin.Mocha.json)
+[![Catppuccin Mocha](https://github.com/user-attachments/assets/b2f09146-3f80-459b-8280-9b2c507e2ed7)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Catppuccin.Mocha.json)
 
-[![W10](https://github.com/user-attachments/assets/9c7eb178-8a33-4a14-b6a9-fc96b298e03d)](https://github.com/user-attachments/files/27684446/W10.json)
+[![W10](https://github.com/user-attachments/assets/9c7eb178-8a33-4a14-b6a9-fc96b298e03d)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/W10.json)
