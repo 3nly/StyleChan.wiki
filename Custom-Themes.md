@@ -9,6 +9,8 @@ It's also possible to click `SFW` or `NSFW` to choose different themes for SFW a
 
 ### Creating Themes
 
+Try the [online theme creator](https://3nly.github.io/StyleChan/creator.html).
+
 Start by going into the StyleChan options menu, then clicking the Create button in the Themes tab.
 
 ![687474703a2f2f692e696d6775722e636f6d2f314d6e635550782e6a7067](https://github.com/user-attachments/assets/651b0622-f80a-47bd-a2d2-b632457ace23)
@@ -30,7 +32,8 @@ In the `Themes` tab of StyleChan options, click the `Import` button at the botto
 
 ![687474703a2f2f692e696d6775722e636f6d2f465371426c6d422e6a7067](https://github.com/user-attachments/assets/7a6ca12f-3262-4f9f-89e6-ce80887f12bf)
 
-It is possible to import 4chanSS and Appchan X styles as well. StyleChan will only accept valid .json files.
+Use the [online theme converter](https://3nly.github.io/StyleChan/converter.html) to convert 4chanSS or AppchanX themes.\
+StyleChan will only accept valid .json files.
 
 ### Custom Themes:
 
