@@ -65,4 +65,4 @@ Note: if you want your custom theme here just [make a post here](https://github.
 
 [![W10](https://github.com/user-attachments/assets/9c7eb178-8a33-4a14-b6a9-fc96b298e03d)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/W10.json)
 
-[![Kuma](https://github.com/user-attachments/assets/bd23e2e6-3ec2-4a2b-a99e-51decaabf9b1)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Kuma.json)
+[![Kuma](https://github.com/user-attachments/assets/52dfff2a-81d7-4d16-b4c8-61b74868f1cb)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Kuma.json)
