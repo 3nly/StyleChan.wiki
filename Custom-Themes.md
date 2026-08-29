@@ -70,3 +70,5 @@ Note: if you want your custom theme here just [make a post here](https://github.
 [![spx A](https://github.com/user-attachments/assets/c119f546-c742-4208-9fc3-00e85ec93333)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/spxA.json)
 
 [![spx B](https://github.com/user-attachments/assets/dbbe247d-25a4-4d87-ab66-d956651cfc3c)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/spxB.json)
+
+[![Heimdallr](https://github.com/user-attachments/assets/3462a0fe-e783-4c57-bb45-1b79099b15f7)](https://raw.githubusercontent.com/3nly/StyleChan/refs/heads/main/themes/Heimdallr.json)
